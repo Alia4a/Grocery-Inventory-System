@@ -1,0 +1,6 @@
+oop2pro.InventoryDeleteItem$5
+oop2pro.InventoryDeleteItem$3
+oop2pro.InventoryDeleteItem$4
+oop2pro.InventoryDeleteItem$1
+oop2pro.InventoryDeleteItem$2
+oop2pro.InventoryDeleteItem
